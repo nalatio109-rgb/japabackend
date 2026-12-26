@@ -13,7 +13,7 @@ export const JAPA_INFO = {
   tiktokUrl: 'https://www.tiktok.com/@japadanang.com',
   messengerUrl: 'https://m.me/japarestaurantdanang',
   email: 'japavn2025@gmail.com',
-  website: 'https://japa.vn/',
+  website: 'https://japarestaurant.com/',
   hours: '10:00 – 22:00 (Mở cửa tất cả các ngày trong tuần)',
   shortHours: '10:00 – 22:00',
   bankId: 'TCB',
